@@ -31,10 +31,9 @@ You need no installation, because only the standard library is used. Each step f
 
 Result of the comparison
 
-	                           Without mutual exclusion	             With Ricart-Agrawala
-Tickets sold (stock = 10)	   12 (overbooked)	                     10
-Stock left	                 -2	                                   0
-Messages exchanged	         0	                                   60
+Without mutual exclusion  Tickets sold(stock = 10):12(overbooked)   Stock left:(-2)    Messages exchanged:(0) 
+
+With Ricart-Agrawala      Tickets sold:(10)	   	                    Stock left:(0)     Messages exchanged:(60)
 
 Summary of the files
 Step	File	Role
