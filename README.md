@@ -36,14 +36,15 @@ Without mutual exclusion  Tickets sold(stock = 10):12(overbooked)   Stock left:(
 With Ricart-Agrawala      Tickets sold:(10)	   	                    Stock left:(0)     Messages exchanged:(60)
 
 Summary of the files
-Step	File	Role
 
-Step1_problem_overbooking.py	Shows the problem: overselling without coordination
+Step,	File and Role:
 
-Step2_lamport_clock.py	Logical clock to order requests
+Step1_problem_overbooking.py:	Shows the problem: overselling without coordination
 
-Step3_ricart_agrawala.py	The mutual exclusion algorithm, with nodes that only exchange messages
+Step2_lamport_clock.py:	 Logical clock to order requests
 
-Step4_ticket_booking.py	Applies the algorithm to the ticket stock
+Step3_ricart_agrawala.py:     The mutual exclusion algorithm, with nodes that only exchange messages
 
-Main.py	Side-by-side comparison
+Step4_ticket_booking.py:      Applies the algorithm to the ticket stock
+
+Step5_Main.py:     Side-by-side comparison
